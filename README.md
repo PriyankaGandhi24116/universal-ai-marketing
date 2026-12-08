@@ -148,14 +148,15 @@ GEMINI_API_KEY=your_api_key_here
 ## 🌐 Application URLs
 
 - Frontend: `http://localhost:5173`
-- Backend: `https://universal-ai-marketing-1.onrender.comuniversal-ai-marketing-1.onrender.com`
-- API Documentation: `https://universal-ai-marketing-1.onrender.comuniversal-ai-marketing-1.onrender.com/docs`
+- Backend: `https://https://universal-ai-marketing-1.onrender.com`
+- API Documentation: `https://https://universal-ai-marketing-1.onrender.com/docs`
 
 ## 🎯 Project Objectives
 
 - Simplify digital marketing activities.
 - Improve content creation using AI.
-- Automate advertisement text extraction.
+- Automate advertisement text
+extraction.
 - Understand customer behaviour through machine learning.
 - Measure and improve campaign performance.
 - Support multilingual marketing.

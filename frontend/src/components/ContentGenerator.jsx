@@ -30,7 +30,7 @@ function ContentGenerator() {
 
     try {
       const response = await fetch(
-        "https://universal-ai-marketing-1.onrender.comuniversal-ai-marketing-1.onrender.com/generate-content",
+        "https://https://universal-ai-marketing-1.onrender.com/generate-content",
         {
           method: "POST",
           headers: {

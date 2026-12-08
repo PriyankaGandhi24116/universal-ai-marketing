@@ -135,7 +135,7 @@ function AdvertisementExtractor() {
 
     try {
       const response = await fetch(
-        "https://universal-ai-marketing-1.onrender.comuniversal-ai-marketing-1.onrender.com/advertisement-summary",
+        "https://https://universal-ai-marketing-1.onrender.com/advertisement-summary",
         {
           method: "POST",
           headers: {
