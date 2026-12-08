@@ -73,7 +73,7 @@ function MarketingTools() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000${features[feature].endpoint}`,
+        `http://https://universal-ai-marketing-1.onrender.com${features[feature].endpoint}`,
         {
           method: "POST",
           headers: {

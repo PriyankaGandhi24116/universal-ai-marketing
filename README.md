@@ -148,8 +148,8 @@ GEMINI_API_KEY=your_api_key_here
 ## 🌐 Application URLs
 
 - Frontend: `http://localhost:5173`
-- Backend: `http://127.0.0.1:8000`
-- API Documentation: `http://127.0.0.1:8000/docs`
+- Backend: `http://https://universal-ai-marketing-1.onrender.com`
+- API Documentation: `http://https://universal-ai-marketing-1.onrender.com/docs`
 
 ## 🎯 Project Objectives
 

@@ -60,7 +60,7 @@ function CustomerSegmentation() {
       formData.append("file", file);
 
       const response = await fetch(
-        "http://127.0.0.1:8000/customer-segmentation/upload",
+        "http://https://universal-ai-marketing-1.onrender.com/customer-segmentation/upload",
         {
           method: "POST",
           body: formData
