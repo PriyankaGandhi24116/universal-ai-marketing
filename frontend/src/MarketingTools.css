@@ -1,0 +1,126 @@
+.marketing-tools {
+  width: 100%;
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(30, 41, 59, 0.08);
+  box-sizing: border-box;
+}
+
+.marketing-tools h1 {
+  font-size: 30px;
+  color: #25234a;
+  margin-bottom: 10px;
+}
+
+.marketing-tools > p {
+  color: #718096;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+.marketing-tools form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 22px;
+}
+
+.marketing-tools label {
+  display: block;
+  color: #34345a;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.marketing-tools input,
+.marketing-tools select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dce1eb;
+  border-radius: 9px;
+  background: #fafbff;
+  color: #33334f;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  margin-top: 7px;
+}
+
+.marketing-tools input:focus,
+.marketing-tools select:focus {
+  border-color: #7656df;
+  box-shadow: 0 0 0 3px rgba(118, 86, 223, 0.12);
+}
+
+.marketing-tools button {
+  grid-column: 1 / -1;
+  padding: 15px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #7254dc, #9272f1);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.marketing-tools button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(114, 84, 220, 0.25);
+}
+
+.marketing-tools button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.marketing-result {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f7f5ff;
+  border: 1px solid #e7e0ff;
+  border-radius: 12px;
+}
+
+.marketing-result h2 {
+  color: #49348e;
+  margin-bottom: 15px;
+  font-size: 21px;
+}
+
+.marketing-result pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: inherit;
+  line-height: 1.8;
+  color: #44445c;
+  font-size: 15px;
+}
+
+.marketing-tools .error {
+  margin-top: 20px;
+  padding: 12px;
+  color: #b42318;
+  background: #fff0ef;
+  border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+  .marketing-tools {
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  .marketing-tools form {
+    grid-template-columns: 1fr;
+  }
+
+  .marketing-tools h1 {
+    font-size: 24px;
+  }
+}

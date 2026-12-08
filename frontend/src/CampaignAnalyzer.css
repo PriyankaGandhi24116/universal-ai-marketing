@@ -1,0 +1,172 @@
+.campaign-analyzer {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(30, 41, 59, 0.08);
+  box-sizing: border-box;
+}
+
+.campaign-header {
+  margin-bottom: 30px;
+}
+
+.campaign-tag {
+  color: #7656df;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.campaign-header h1 {
+  color: #25234a;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.campaign-header p {
+  color: #718096;
+  font-size: 15px;
+}
+
+.campaign-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.campaign-field label {
+  display: block;
+  color: #34345a;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.campaign-field input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce1eb;
+  border-radius: 9px;
+  background: #fafbff;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.campaign-field input:focus {
+  border-color: #7656df;
+  box-shadow: 0 0 0 3px rgba(118, 86, 223, 0.12);
+}
+
+.campaign-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.analyze-button,
+.reset-button {
+  padding: 14px 25px;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.analyze-button {
+  background: linear-gradient(135deg, #7254dc, #9272f1);
+  color: white;
+}
+
+.reset-button {
+  background: #f0edff;
+  color: #6549c5;
+}
+
+.analyze-button:hover,
+.reset-button:hover {
+  transform: translateY(-2px);
+}
+
+.campaign-error {
+  margin-top: 20px;
+  padding: 12px;
+  color: #b42318;
+  background: #fff0ef;
+  border-radius: 8px;
+}
+
+.campaign-results {
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid #e8eaf0;
+}
+
+.campaign-results h2 {
+  color: #25234a;
+  font-size: 24px;
+}
+
+.report-name {
+  color: #718096;
+  margin-bottom: 20px;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.metric-card {
+  padding: 23px;
+  background: #f7f5ff;
+  border: 1px solid #e7e0ff;
+  border-radius: 13px;
+}
+
+.metric-card span {
+  color: #66627c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.metric-card h3 {
+  color: #6549c5;
+  font-size: 27px;
+  margin: 13px 0 5px;
+  overflow-wrap: anywhere;
+}
+
+.metric-card small {
+  color: #9692a8;
+  font-size: 12px;
+}
+
+@media (max-width: 750px) {
+  .campaign-analyzer {
+    padding: 20px;
+  }
+
+  .campaign-form {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .campaign-header h1 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 450px) {
+  .metric-grid {
+    grid-template-columns: 1fr;
+  }
+}
