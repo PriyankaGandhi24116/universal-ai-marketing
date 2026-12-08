@@ -73,7 +73,7 @@ function MarketingTools() {
 
     try {
       const response = await fetch(
-        `https://https://universal-ai-marketing-1.onrender.com${features[feature].endpoint}`,
+        `https://universal-ai-marketing-1.onrender.com${features[feature].endpoint}`,
         {
           method: "POST",
           headers: {
