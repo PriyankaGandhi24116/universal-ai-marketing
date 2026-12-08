@@ -56,7 +56,7 @@ function App() {
   const [activeModule, setActiveModule] = useState("");
 
   useEffect(() => {
-    fetch("http://https://universal-ai-marketing-1.onrender.com/health")
+    fetch("https://universal-ai-marketing-1.onrender.comuniversal-ai-marketing-1.onrender.com/health")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Backend unavailable");

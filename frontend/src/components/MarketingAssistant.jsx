@@ -22,7 +22,7 @@ function MarketingAssistant() {
 
     try {
       const response = await fetch(
-        "http://https://universal-ai-marketing-1.onrender.com/marketing-assistant",
+        "https://universal-ai-marketing-1.onrender.comuniversal-ai-marketing-1.onrender.com/marketing-assistant",
         {
           method: "POST",
           headers: {
